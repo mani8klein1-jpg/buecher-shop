@@ -116,7 +116,7 @@ function filterKategorie(kategorieId, eventOrButton) {
         eventOrButton.preventDefault();
     }
 
-    bannerAusblenden();
+    // Banner bleibt sichtbar und fährt beim Scrollen nach oben aus dem Bild.
 
     const anzahlElement = document.getElementById('suchErgebnisAnzahl');
     const untertitelElement = document.getElementById('kategorieUntertitel');
@@ -176,7 +176,7 @@ function zurKategorieScrollen() {
         zielElement.getBoundingClientRect().top +
         window.scrollY -
         headerHoehe -
-        150; // 150px Abstand, damit der Banner drüber verschwindet
+        15; // Überschrift direkt unter der fixierten Navigation positionieren
 
     const startPosition = window.scrollY;
     const strecke = Math.max(0, zielPosition) - startPosition;
